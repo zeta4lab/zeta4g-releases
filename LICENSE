@@ -1,0 +1,79 @@
+Zeta4G Proprietary Source Notice
+
+Document-Version: 1.1.0
+Owner: Kangyou Choi
+Effective-Date: 2026-08-08
+Copyright: Copyright (c) 2024-2026 Kangyou Choi. All Rights Reserved.
+
+NOTICE
+
+Zeta4G, including its source code, documentation, build materials, and binary
+artifacts, is proprietary and confidential. Possession of a copy does not grant
+permission to use, copy, modify, disclose, publish, or distribute it.
+
+PUBLIC BINARY DISTRIBUTION
+
+An official unmodified binary release may be downloaded and retained for
+installation preparation. Download or possession does not authorize execution,
+production use, redistribution, reverse engineering, or access to source code.
+Execution requires both an applicable written agreement and a valid signed
+technical entitlement bound to the exact edition and installation.
+
+OWNERSHIP
+
+Zeta4G and all related intellectual property are owned exclusively by Kangyou
+Choi. No ownership interest is transferred by access to the software or by a
+commercial evaluation, subscription, or support arrangement.
+
+USE, COPYING, AND DISTRIBUTION RESTRICTIONS
+
+Use requires a valid written agreement with the owner. Except to the extent that
+an applicable signed agreement expressly permits it, you may not:
+
+- use, copy, modify, translate, publish, or distribute the software;
+- reverse engineer, decompile, disassemble, or derive source from the software;
+- sublicense, sell, rent, lease, transfer, or provide the software to a third
+  party; or
+- remove or alter this notice or any proprietary marking.
+
+Unless the applicable signed agreement expressly states otherwise, a technical
+entitlement begins at its Authority issuance timestamp and expires at the same
+UTC clock time on the first calendar anniversary. An issuance on February 29
+expires on the last day of February in the following year. A shared or wildcard
+installation entitlement is not permitted.
+
+WARRANTY
+
+TO THE MAXIMUM EXTENT PERMITTED BY LAW, THE SOFTWARE IS PROVIDED "AS IS" AND
+WITHOUT WARRANTIES OF ANY KIND, EXPRESS, IMPLIED, OR STATUTORY, INCLUDING
+MERCHANTABILITY, FITNESS FOR A PARTICULAR PURPOSE, TITLE, AND NON-INFRINGEMENT.
+
+LIABILITY
+
+TO THE MAXIMUM EXTENT PERMITTED BY LAW, THE OWNER IS NOT LIABLE FOR INDIRECT,
+INCIDENTAL, SPECIAL, EXEMPLARY, CONSEQUENTIAL, OR PUNITIVE DAMAGES, OR FOR LOSS
+OF DATA, REVENUE, PROFITS, OR BUSINESS, ARISING FROM OR RELATED TO THE SOFTWARE.
+ANY LIABILITY THAT CANNOT BE EXCLUDED IS LIMITED AS PROVIDED BY THE APPLICABLE
+SIGNED AGREEMENT.
+
+SUPPORT
+
+No maintenance, update, service level, or support obligation is created by this
+notice. Support is provided only when and to the extent stated in an applicable
+signed agreement.
+
+PRIVACY
+
+This repository and its release artifacts do not define a customer-specific
+privacy arrangement and must not contain customer records or executed
+agreements. Any processing of personal data is governed only by an applicable
+signed agreement and privacy terms.
+
+APPLICABLE TERMS
+
+Distribution recipients must also receive the Zeta4G Product Terms located at
+`legal/ZETA4G-PRODUCT-TERMS.md`. If those terms conflict with an applicable
+signed agreement, the signed agreement controls for the parties to that
+agreement.
+
+Licensing inquiries: zeta4lab@gmail.com
