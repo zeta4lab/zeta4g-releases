@@ -1,6 +1,6 @@
 Zeta4G Proprietary Source Notice
 
-Document-Version: 1.1.0
+Document-Version: 1.2.0
 Owner: Kangyou Choi
 Effective-Date: 2026-08-08
 Copyright: Copyright (c) 2024-2026 Kangyou Choi. All Rights Reserved.
@@ -13,11 +13,13 @@ permission to use, copy, modify, disclose, publish, or distribute it.
 
 PUBLIC BINARY DISTRIBUTION
 
-An official unmodified binary release may be downloaded and retained for
-installation preparation. Download or possession does not authorize execution,
-production use, redistribution, reverse engineering, or access to source code.
-Execution requires both an applicable written agreement and a valid signed
-technical entitlement bound to the exact edition and installation.
+An official unmodified binary release may be downloaded, installed, and
+executed under the Automatic Evaluation License below after the operator
+expressly accepts the accompanying Zeta4G Product Terms and the software
+receives a valid signed evaluation entitlement. No separate written customer
+agreement is required for that evaluation. Any use after the evaluation or
+under a commercial license requires a separate written agreement and a valid
+signed commercial entitlement.
 
 OWNERSHIP
 
@@ -25,10 +27,32 @@ Zeta4G and all related intellectual property are owned exclusively by Kangyou
 Choi. No ownership interest is transferred by access to the software or by a
 commercial evaluation, subscription, or support arrangement.
 
+AUTOMATIC EVALUATION LICENSE
+
+The owner grants the recipient a limited, non-exclusive, non-transferable,
+revocable right to run an official unmodified Zeta4G binary during one automatic
+evaluation period for the recipient's internal evaluation and workloads. The
+period begins at the Authority-recorded first activation of a device and ends
+at the same UTC clock time on its first calendar anniversary. An activation on
+February 29 expires on the last day of February in the following year.
+
+Base, HA, and GX share the same evaluation period on a device. Reinstallation,
+local-state deletion, edition switching, release upgrading, or use of a
+different installation path does not start another period. The evaluation is
+not renewable. When it expires, use must stop unless the owner separately
+approves a commercial license and issues a valid commercial entitlement.
+
+The evaluation may be used with production workloads solely at the recipient's
+risk. It includes no service level, maintenance, support, warranty, backup,
+security, regulatory, or fitness commitment. The recipient remains responsible
+for its data, backups, access controls, legal compliance, and decision to rely
+on evaluation software.
+
 USE, COPYING, AND DISTRIBUTION RESTRICTIONS
 
-Use requires a valid written agreement with the owner. Except to the extent that
-an applicable signed agreement expressly permits it, you may not:
+Except for the Automatic Evaluation License above or to the extent that an
+applicable signed agreement expressly permits it, the recipient may not use the
+software. In all cases, the recipient may not:
 
 - use, copy, modify, translate, publish, or distribute the software;
 - reverse engineer, decompile, disassemble, or derive source from the software;
@@ -36,11 +60,10 @@ an applicable signed agreement expressly permits it, you may not:
   party; or
 - remove or alter this notice or any proprietary marking.
 
-Unless the applicable signed agreement expressly states otherwise, a technical
-entitlement begins at its Authority issuance timestamp and expires at the same
-UTC clock time on the first calendar anniversary. An issuance on February 29
-expires on the last day of February in the following year. A shared or wildcard
-installation entitlement is not permitted.
+A technical entitlement enforces product policy but does not itself expand the
+rights granted by this notice, the Product Terms, or an applicable signed
+agreement. Commercial rights, term, scope, and renewal are governed by the
+separate written agreement.
 
 WARRANTY
 

@@ -1,44 +1,60 @@
 # Zeta4G Product Terms
 
-- Document version: 1.1.0
+- Document version: 1.2.0
 - Owner: Kangyou Choi
 - Effective date: 2026-08-08
 
 These product terms govern access to and use of Zeta4G unless a signed agreement
-with the owner states different terms. They are a distribution template and are
-not a customer-specific or executed agreement.
+with the owner states different terms. By selecting the evaluation-terms
+acceptance option and activating Zeta4G, the recipient accepts these terms.
 
 ## License grant
 
-An official unmodified binary release may be downloaded and retained for
-installation preparation. Download, repository access, or possession does not
-grant a right to execute, operate, modify, redistribute, reverse engineer, or
-obtain source code. A valid written agreement with the owner must identify the
-permitted edition, installation, term, users, nodes, resources, and purpose. Any
-rights not expressly granted are reserved.
+The owner grants the recipient a limited, non-exclusive, non-transferable,
+revocable right to download, install, and run an official unmodified Zeta4G
+binary during the Automatic Evaluation Period below. A separate written
+customer agreement is not required for this evaluation. The right is limited to
+the recipient's own evaluation and workloads and is subject to a valid signed
+evaluation entitlement. Any rights not expressly granted are reserved.
+
+The evaluation may be used with production workloads solely at the recipient's
+risk. The recipient is responsible for its data, backups, access controls,
+security, legal and regulatory compliance, and decision to rely on evaluation
+software. Commercial use after the evaluation requires a separate written
+agreement and a valid signed commercial entitlement.
 
 ## Use, copying, and distribution restrictions
 
-Unless an applicable signed agreement expressly permits it, the recipient must
-not use, copy, modify, disclose, publish, distribute, sublicense, sell, rent,
-lease, transfer, reverse engineer, decompile, or disassemble Zeta4G. Proprietary
-markings and the accompanying source notice must remain intact.
+Except for the evaluation right above or as an applicable signed agreement
+expressly permits, the recipient must not use or copy Zeta4G. The recipient must
+not modify, disclose, publish, distribute, sublicense, sell, rent, lease,
+transfer, reverse engineer, decompile, disassemble, bypass technical controls,
+or derive source from Zeta4G. Proprietary markings and the accompanying source
+notice must remain intact.
 
-## Commercial entitlement
+## Automatic Evaluation Period
+
+The period begins at the Authority-recorded first activation of a device and
+expires at the same UTC clock time on its first calendar anniversary. For a
+February 29 activation, the anniversary is the last day of February in the
+following year. Base, HA, and GX share one evaluation period on that device.
+
+Reinstalling the application, package, container, operating system, or local
+state; switching editions; changing the installation path; or upgrading a
+release does not create a new period. Device recognition is a technical control
+and may require an Internet connection and stable hardware or provider
+identity. The evaluation is not renewable. At expiry the recipient must stop
+using Zeta4G unless the owner separately approves a commercial license and
+issues a valid commercial entitlement.
+
+## Technical and commercial entitlement
 
 Technical entitlement checks do not create or expand legal rights. A valid
 license artifact only enables the product capabilities encoded in that artifact;
-the applicable signed agreement remains the source of the recipient's legal
-rights and obligations.
-
-Unless the applicable signed agreement expressly states otherwise, every Base,
-HA, or GX technical entitlement is issued for one exact installation and one
-exact edition. Its `not_before` value equals the Authority `issued_at` value and
-its `expires_at` value is the same UTC clock time on the first calendar
-anniversary. For a February 29 issuance, the anniversary is the last day of
-February in the following year. Shared and wildcard installation entitlements
-are not valid. Renewal requires a newly signed successor entitlement and current
-revocation snapshot before the existing entitlement expires.
+these terms govern evaluation rights, and an applicable signed agreement governs
+commercial rights and obligations. Commercial scope, term, renewal, users,
+nodes, resources, and purpose are defined only by that separate agreement and
+its signed commercial entitlement.
 
 ## Warranty disclaimer
 
@@ -56,9 +72,9 @@ LIMITED AS PROVIDED BY THE APPLICABLE SIGNED AGREEMENT.
 
 ## Support boundary
 
-These terms do not include maintenance, updates, service levels, response times,
-professional services, or support. Those obligations exist only when stated in
-an applicable signed agreement.
+The automatic evaluation includes no maintenance, updates, service levels,
+response times, professional services, or support. Those obligations exist only
+when stated in an applicable signed agreement.
 
 ## Privacy boundary
 
@@ -75,9 +91,11 @@ repository or included in its build context or release artifacts.
 
 ## Termination
 
-Rights granted under an applicable agreement end when that agreement expires or
-is terminated. On termination, the recipient must stop use and handle all copies
-as required by the applicable agreement.
+Evaluation rights end automatically when the Automatic Evaluation Period
+expires or these terms are terminated. Rights granted under an applicable
+agreement end when that agreement expires or is terminated. The recipient must
+then stop use and handle all copies as required by these terms or that
+agreement.
 
 ## Order of precedence
 
