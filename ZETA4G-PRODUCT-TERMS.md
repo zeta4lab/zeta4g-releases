@@ -1,3 +1,8 @@
+> **Historical terms.** The August 2026 text below applies to versions
+> distributed under those terms. Zeta4G server v1.0.0 uses the
+> [Registered Use License 1.2](licenses/Registered-Use-1.2.txt).
+> Refer to the license included with your release.
+
 # Zeta4G Product Terms
 
 - Document version: 1.2.0
