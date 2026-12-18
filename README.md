@@ -6,16 +6,15 @@ binaries. The server source is private.
 
 ## Server license and hosted services
 
-Zeta4G server v1.0.0 ships under the [Registered Use License 1.2](https://github.com/zeta4lab/zeta4g-releases/blob/main/licenses/Registered-Use-1.2.txt).
-It requires registration and grants use for the registered user's own personal
-or business purposes. For third-party hosting or service provision, obtain
-separate written permission from the copyright owner.
+Zeta4G server v1.0.1 requires registration under the
+[Registered Use License 1.3](https://github.com/zeta4lab/zeta4g-releases/blob/main/licenses/Registered-Use-1.3.txt).
+Registered users may run it locally or on remote or cloud infrastructure they
+control for personal or internal organizational use. Offering Zeta4G or its
+functionality to third parties as SaaS, hosting, a managed service or a cloud
+service requires separate written permission from the copyright owner.
+This applies to paid and free services, including access via APIs and plugins.
 
-Server builds distributed under license 1.3 will expressly prohibit offering
-Zeta4G to third parties as SaaS, hosting, a managed service or a cloud service
-without separate written permission, whether paid or free. Personal or internal
-organizational use on infrastructure you control, including remote or cloud
-infrastructure, remains permitted subject to the applicable registration terms.
+Server v1.0.0 retains its [Registered Use License 1.2](https://github.com/zeta4lab/zeta4g-releases/blob/main/licenses/Registered-Use-1.2.txt).
 Earlier grants and separately licensed components retain their original terms.
 
 ## Installing Base

@@ -1,0 +1,104 @@
+Zeta4G Registered Use License
+Version 1.3 — 2026-12-18
+
+Copyright 2024-2026 Kangyou Choi. All rights reserved.
+
+1. Scope and separate licenses
+
+These terms apply to the proprietary Zeta4G server software and private
+components distributed with these terms ("Software"). Public client and
+protocol packages expressly identified as Apache-2.0 in their package
+manifests remain under that license; see LICENSE-APACHE. Third-party
+components remain under their own licenses and notices. These terms do not
+replace any rights previously granted under another license.
+
+2. Registration, trial and optional paid use
+
+Viewing help, version, license terms, or build metadata requires no registration.
+
+Before running the Software, you must register with Kangyou Choi using
+z4g setup (https://license.zeta4.net) and receive a signed license identifying
+you or your organization ("Registered User"). Subject to these terms, the
+copyright owner grants a non-exclusive, non-transferable right to install
+and run the covered server editions for the Registered User's own personal
+or business purposes during the applicable term. Employees and contractors
+may operate the Software on the Registered User's behalf. Use during the
+trial is royalty-free. Earlier grants keep their original terms, including
+any royalty-free or perpetual rights.
+
+For new Base users, Polar records a single 365-day trial for the registered
+device. The trial starts when Polar confirms enrollment. No payment method
+is required. With no paid opt-in, there is no charge when the trial ends.
+If you add billing details to subscribe during the trial, monthly billing
+starts at trial end. If you resume during the subsequent 14-day recovery
+window, billing starts immediately. Review prices, taxes and renewal terms
+in Polar. Manage payment and cancellation at https://license.zeta4.net/account/.
+The right to use Base continues for confirmed paid periods.
+
+Renewing a signed file, reinstalling, or changing email does not restart
+the trial. Signed v2 files are valid for up to seven days, with up to
+three additional days of offline grace. Neither extends the trial.
+After expiry or loss of renewal, recovery mode lets you read, back up
+and export your own data. License renewal never authorizes payment.
+Internal v1 registrations retain their original rights.
+
+Registration is required even when no fee is charged. A registration
+license is not a subscription, does not expire unless it expressly says so,
+and does not entitle you to support, updates, or rights in later software
+releases distributed under different terms.
+
+3. Restrictions and distribution
+
+You may not run the Software without a valid registration license, share or
+transfer that license to another individual or organization, or remove or
+bypass registration checks.
+
+You may run the Software on your own devices or on remote infrastructure,
+including cloud infrastructure, under your control for your own personal use
+or your organization's internal use. Employees and contractors may operate
+it solely on your behalf for those purposes.
+
+Without separate written permission from the copyright owner, you may not
+provide the Software or its functionality to third parties as software as a
+service (SaaS), a hosted or managed service, or a cloud service, whether for
+a fee or free of charge. This restriction also applies when the service is
+delivered through an API, a plugin, or another interface.
+
+You may redistribute unmodified official installers or binary packages
+only with these terms and all applicable third-party notices intact.
+Recipients must register for their own use. No server source code or
+modification rights are granted by these terms. Rights that applicable
+law does not permit to be restricted remain unaffected.
+
+4. Registration information
+
+Registration uses the identity and contact information you submit to
+administer your registration. A separate privacy notice describes the
+information collected and its retention. These terms do not authorize
+collection of database contents, queries, documents, or ongoing usage
+telemetry. Registration licenses can be verified offline.
+
+5. Ownership and termination
+
+All rights not expressly granted are reserved. You retain all rights in
+your own data. These terms grant no trademark rights or rights in the
+copyright owner's signing keys.
+
+If you materially breach these terms, the copyright owner may terminate
+your permission by written notice if you do not remedy the breach within
+30 days after receiving the notice. On termination, stop running the
+Software. Termination does not transfer ownership of or require deletion
+of your own data.
+
+6. Warranty and liability
+
+TO THE MAXIMUM EXTENT PERMITTED BY LAW, THE SOFTWARE IS PROVIDED "AS IS",
+WITHOUT WARRANTY OF ANY KIND. THE COPYRIGHT OWNER IS NOT LIABLE FOR
+DAMAGES ARISING FROM THE SOFTWARE OR ITS USE, EXCEPT TO THE EXTENT SUCH
+LIABILITY CANNOT LAWFULLY BE EXCLUDED.
+
+7. Other permissions
+
+For use outside this license, contact zeta4lab@gmail.com. Changes to these
+terms do not retroactively withdraw permissions already granted for
+software received under earlier terms.

@@ -1,6 +1,6 @@
 # Verify a Zeta4G release
 
-For **v1.0.0**, use the **v2** public key. Run both steps in the same Bash
+For **v1.0.1**, use the **v2** public key. Run both steps in the same Bash
 session from the root of a trusted, up-to-date checkout of
 [`zeta4lab/zeta4g-releases` on `main`](https://github.com/zeta4lab/zeta4g-releases/tree/main).
 Older tags may contain outdated instructions.
@@ -8,7 +8,7 @@ Older tags may contain outdated instructions.
 | Release | Trusted public key |
 | --- | --- |
 | v0.29.0 and v0.30.0 | [production-release-signing-v1.pub](production-release-signing-v1.pub) |
-| v0.33.0 onward, including v1.0.0 | [production-release-signing-v2.pub](production-release-signing-v2.pub) |
+| v0.33.0 onward, including v1.0.1 | [production-release-signing-v2.pub](production-release-signing-v2.pub) |
 
 The release also includes a copy of its public key. Keep the trusted checkout
 separate from the download so that the check can detect a substituted key.
@@ -22,7 +22,7 @@ Set `tag` to the exact release you intend to install. Download into a new
 directory and continue only if the command succeeds.
 
 ```bash
-tag=v1.0.0
+tag=v1.0.1
 assets=$(mktemp -d) &&
   gh release download "$tag" --repo zeta4lab/zeta4g-releases --dir "$assets"
 ```
@@ -101,6 +101,6 @@ PY
 ```
 
 Install only after the **final line** confirms the requested tag and file
-count. For v1.0.0, expect `Verified v1.0.0 and all 21 files` followed by the
+count. For v1.0.1, expect `Verified v1.0.1 and all 21 files` followed by the
 download directory. OpenSSL's earlier `Verified OK` covers only the manifest
 signature. Verification grants no license to run the software.
